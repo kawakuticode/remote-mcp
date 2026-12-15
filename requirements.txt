@@ -1,0 +1,17 @@
+# Python packages for the MCP server on Azure Functions (Flex Consumption, Linux)
+# Place this file in the same folder as host.json and function_app.py
+
+# DO NOT add azure-functions-worker here.
+# The Python worker is managed by the Azure Functions platform.
+
+# Azure Functions library (beta version needed for the newer MCP features)
+azure-functions>=2.2.0b3
+
+# Azure services
+azure-identity
+azure-storage-blob
+
+# Other packages used by the tools
+aiohttp
+qrcode[pil]
+mcp
