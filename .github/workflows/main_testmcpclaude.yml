@@ -70,6 +70,7 @@ jobs:
         id: deploy-to-function
         with:
           app-name: 'testmcpclaude'
-          slot-name: 'Production'
           package: ${{ env.AZURE_FUNCTIONAPP_PACKAGE_PATH }}
-          publish-profile: ${{ secrets.AZUREAPPSERVICE_PUBLISHPROFILE_689D8F26223E411A955AF92672BC7FCB }}
+          publish-profile: ${{ secrets.AZURE_FUNCTIONAPP_PUBLISH_PROFILE }}
+          sku: flexconsumption
+          remote-build: true
